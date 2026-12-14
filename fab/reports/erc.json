@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T23:09:07",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c668e94c-3737-5dae-920a-ac7ec2149c1d",
+            "violations": [
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 205.74
+                            },
+                            "uuid": "2163a83a-fd78-5364-bf25-2a5179681871"
+                        },
+                        {
+                            "description": "Symbol U2 Pin 3 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 236.22,
+                                "y": 205.74
+                            },
+                            "uuid": "edebc83b-4201-5b4f-97fc-4cbd2027182d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        }
+    ],
+    "source": "desk-lamp-pcb.kicad_sch"
+}

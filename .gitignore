@@ -1,0 +1,24 @@
+# KiCad backups, caches, local state
+*-backups/
+*.kicad_prl
+*.lck
+\#auto_saved_files#
+_autosave-*
+fp-info-cache
+*.bak
+*~
+
+# build scratch
+routing/tmp/
+routing/exp*
+routing/fp-lib-table
+routing/lib/
+routing/*.png
+__pycache__/
+*.pyc
+
+# large downloaded tool (fetch with scripts/get_tools.sh)
+tools/freerouting/*.jar
+
+.DS_Store
+.env

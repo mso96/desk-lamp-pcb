@@ -1,0 +1,1467 @@
+{
+ "0603WAF1001T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 1k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C21190",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF1001T5E",
+   "package": "0603",
+   "price10": 0.0015,
+   "stock": 34194599,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900298162",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1001T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C4944058",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF1001T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900310462",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "SR 1K 1% 0603WAF1001T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "0603WAF1002T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 10k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C25804",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "price10": 0.0017,
+   "stock": 44351632,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html"
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900298159",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1002T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900021713",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1002T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "0603WAF1004T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 1M\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C22935",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF1004T5E",
+   "package": "0603",
+   "price10": 0.0016,
+   "stock": 5681241,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1004t5e_C22935.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900098379",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1004T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900040478",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1004T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "0603WAF2200T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 220\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C22962",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "price10": 0.0016,
+   "stock": 3046724,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf2200t5e_C22962.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900098372",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF2200T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900045624",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF2200T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "0603WAF3300T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 330\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C23138",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF3300T5E",
+   "package": "0603",
+   "price10": 0.0014,
+   "stock": 2136432,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf3300t5e_C23138.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900045625",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF3300T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "0603WAF4701T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 4.7k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C23162",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF4701T5E",
+   "package": "0603",
+   "price10": 0.0016,
+   "stock": 18086952,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900097461",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF4701T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C3446183",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF4701T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900310464",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "SR 4.7K 1% 0603WAF4701T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "0603WAF5101T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 5.1k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C23186",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF5101T5E",
+   "package": "0603",
+   "price10": 0.0015,
+   "stock": 13842028,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf5101t5e_C23186.html"
+  },
+  {
+   "desc": "0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C3445920",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF5101T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "178.6165.0002": [
+  {
+   "desc": "1 80V Blade Bracket type \u63d2\u4ef6 Fuseholders ROHS",
+   "lcsc": "C207061",
+   "mfr": "Littelfuse",
+   "mpn": "178.6165.0002",
+   "package": "Plugin",
+   "price10": 1.9852,
+   "stock": 1265,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/fuseholders_littelfuse-178-6165-0002_C207061.html"
+  }
+ ],
+ "19-217/GHC-YR1S2/3T": [
+  {
+   "desc": "-30\u2103~+85\u2103 130\u00b0 2.6V~3.6V 20mA 515nm~530nm 520nm 72mW 900mcd Discrete Diode Emerald Green 0603 LED Indication - Discrete ROHS",
+   "lcsc": "C84267",
+   "mfr": "Foshan NationStar Optoelectronics",
+   "mpn": "NCD0603G1",
+   "package": "0603",
+   "price10": 0.0153,
+   "stock": 579081,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/led-indication-discrete_foshan-nationstar-optoelectronics-ncd0603g1_C84267.html"
+  },
+  {
+   "desc": "-30\u2103~+85\u2103 130\u00b0 2.6V~3.6V 20mA 340mcd 520nm 520nm~535nm 72mW Discrete Diode Emerald Green 0603 LED Indication - Discrete ROHS",
+   "lcsc": "C87326",
+   "mfr": "Foshan NationStar Optoelectronics",
+   "mpn": "NCD0603G2",
+   "package": "0603",
+   "price10": 0.0277,
+   "stock": 37509,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/led-indication-discrete_foshan-nationstar-optoelectronics-ncd0603g2_C87326.html"
+  },
+  {
+   "desc": "-40\u2103~+85\u2103 120\u00b0 25mA 3.3V 518nm 520nm~535nm 95mW Discrete Diode Emerald Green Water Clear 0603 LED Indication - Discrete ROHS",
+   "lcsc": "C2986059",
+   "mfr": "Everlight Elec",
+   "mpn": "19-217/GHC-YR1S2/6T",
+   "package": "0603",
+   "price10": 0.0169,
+   "stock": 781111,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/led-indication-discrete_everlight-elec-19-217-ghc-yr1s2-6t_C2986059.html"
+  },
+  {
+   "desc": "-40\u2103~+85\u2103 110mW 120\u00b0 199mcd 20mA 3.3V 518nm 520nm~535nm Discrete Diode Emerald Green Water Clear 0603 LED Indication - Discrete ROHS",
+   "lcsc": "C72043",
+   "mfr": "Everlight Elec",
+   "mpn": "19-217/GHC-YR1S2/3T",
+   "package": "0603",
+   "price10": 0.0239,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/led-indication-discrete_everlight-elec-19-217-ghc-yr1s2-3t_C72043.html"
+  },
+  {
+   "desc": "0603G New Arrivals ROHS",
+   "lcsc": "C5182730",
+   "mfr": "Everlight Elec",
+   "mpn": "19-217/GHC-YR1S2/3T-YJLTY",
+   "package": "0603-G",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "1x10P 2.54mm Pin Header": [
+  {
+   "desc": "-40\u2103~+105\u2103 1 10P 1x10P 2.54mm 3A Black Brass Pin Header Through Hole \u63d2\u4ef6,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C57369",
+   "mfr": "BOOMELE(Boom Precision Elec)",
+   "mpn": "2.54-1*10PPin",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0726,
+   "stock": 23767,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/pin-headers_boomele-boom-precision-elec-2-54-1-10p_C57369.html"
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 10P 1kV 1x10P 2.54mm 2.5mm 3A 3mm 6mm Black Brass Gold Pin Header Through Hole \u63d2\u4ef6,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C42431810",
+   "mfr": "JXTCONN",
+   "mpn": "PH2.54-1X10P-H25",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0522,
+   "stock": 5477,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 10P 1kV 1x10P 2.54mm 2.5mm 3A 6mm Black Brass Gold Pin Header Surface Mount, Right Angle SMD,P=2.54mm,\u5367\u8d34 Pin Headers ROHS",
+   "lcsc": "C46061683",
+   "mfr": "hanxia",
+   "mpn": "HX PZ2.54-1x10P WT",
+   "package": "SMD,P=2.54mm,Surface Mount\uff0cRight Angle",
+   "price10": 0.2085,
+   "stock": 446,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 10P 1x10P 2.54mm 2.5mm 3A 3mm 6mm Black Brass Gold Square pin Through Hole Plugin,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C27985194",
+   "mfr": "Hong Cheng",
+   "mpn": "HC-PZ254-11.5L-1x10PZ",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0535,
+   "stock": 1555,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/pin-headers_hong-cheng-hc-pz254-11-5l-1x10pz_C27985194.html"
+  },
+  {
+   "desc": "Plugin,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C56434737",
+   "mfr": "YIXINYING",
+   "mpn": "YXY-PZ2.54-1X10PIN-DIP",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0433,
+   "stock": 905,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "1x6P 2.54mm Pin Header": [
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x6P 2.54mm 2.5mm 3A 3mm 6 6mm Black Brass Gold Square pin Through Hole Plugin,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C55629813",
+   "mfr": "SHOU HAN",
+   "mpn": "SH-PZ254V-1x6P",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0461,
+   "stock": 3682,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x6P 2.54mm 2.5mm 3A 3mm 6 6mm Black Brass Gold Right Angle Square pin Push-Pull,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C55629820",
+   "mfr": "SHOU HAN",
+   "mpn": "SH-PZ254R-1x6P",
+   "package": "Push-Pull,P=2.54mm",
+   "price10": 0.0507,
+   "stock": 970,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x6P 2.54mm 2.5mm 3A 3mm 6P 6mm Black Brass Gold Pin Header Through Hole \u63d2\u4ef6,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C42431790",
+   "mfr": "JXTCONN",
+   "mpn": "PZ2.54-1X6P-H25",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0332,
+   "stock": 4421,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x6P 2.54mm 2.5mm 3A 3mm 6P 6mm Black Brass Gold Right Angle Square pin Push-Pull,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C32713265",
+   "mfr": "hanxia",
+   "mpn": "HX PZ2.54-1x6P WZ",
+   "package": "Push-Pull,P=2.54mm",
+   "price10": 0.0525,
+   "stock": 6504,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/pin-headers_hanxia-hx-pz2-54-1x6p-wz_C32713265.html"
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x6P 2.54mm 2.5mm 3A 3mm 6P 6mm Black Brass Gold Square pin Through Hole Plugin,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C32713272",
+   "mfr": "hanxia",
+   "mpn": "HX PZ2.54-1x6P ZZ",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0465,
+   "stock": 20301,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/pin-headers_hanxia-hx-pz2-54-1x6p-zz_C32713272.html"
+  }
+ ],
+ "2200uF 16V": [
+  {
+   "desc": "-40\u2103~+105\u2103 10000hrs@105\u2103 12.5mm 16V 2.6A@100kHz 20mm 2200uF 25m\u03a9@100kHz 5mm \u00b120% \u63d2\u4ef6,D12.5xL20mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+   "lcsc": "C371121",
+   "mfr": "SamYoung Electronics",
+   "mpn": "NXQ16V2200M12.5*20 3.2CC",
+   "package": "Plugin,D12.5xL20mm",
+   "price10": 0.4771,
+   "stock": 9,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_samyoung-electronics-nxq16v2200m12-5-20-3-2cc_C371121.html"
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 10mm 16V 2200uF 25mm 5mm \u00b120% \u63d2\u4ef6,D10xL25mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+   "lcsc": "C2960405",
+   "mfr": "HRK",
+   "mpn": "16V2200uF CD288",
+   "package": "Plugin,D10xL25mm",
+   "price10": 0.1089,
+   "stock": 1,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_hrk-16v2200uf-cd288_C2960405.html"
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1.9A@100kHz 10000hrs@105\u2103 12.5mm 16V 20mm 2200uF 35m\u03a9@100kHz 5mm \u00b120% \u63d2\u4ef6,D12.5xL20mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+   "lcsc": "C3002441",
+   "mfr": "SamYoung Electronics",
+   "mpn": "NXA16V2200M12.5*20 5.0TP",
+   "package": "Plugin,D12.5xL20mm",
+   "price10": 0.3742,
+   "stock": 364,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_samyoung-electronics-nxa16v2200m12-5-20-5-0tp_C3002441.html"
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 10000hrs@105\u2103 12.5mm 16V 18m\u03a9@100kHz 2.48A@100kHz 20mm 2200uF 5mm Polarized \u00b120% Plugin,D12.5xL20mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+   "lcsc": "C22395090",
+   "mfr": "SamYoung Electronics",
+   "mpn": "NXH16VB2200M12.5*20 5.0TP",
+   "package": "Plugin,D12.5xL20mm",
+   "price10": 0.4383,
+   "stock": 185,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_samyoung-electronics-nxh16vb2200m12-5-20-5-0tp_C22395090.html"
+  },
+  {
+   "desc": "-55\u2103~+105\u2103 10mm 14m\u03a9@100kHz 15mm 16V 2000hrs@105\u2103 2200uF 5.1A@100kHz 5mm Polarized Polymer \u00b120% Plugin,D10xL15mm Polymer Aluminum Capacitors ROHS",
+   "lcsc": "C46550444",
+   "mfr": "jieerrui",
+   "mpn": "PA16V2200M10x15",
+   "package": "Plugin,D10xL15mm",
+   "price10": 0.3726,
+   "stock": 3462,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "AON6411": [
+  {
+   "desc": "-55\u2103~+150\u2103 1 P-Channel 1.395nF 1.3V 10.29nF 140nC@4.5V 20V 85A DFN-8(5x6) MOSFETs ROHS",
+   "lcsc": "C81007",
+   "mfr": "Alpha & Omega Semicon",
+   "mpn": "AON6411",
+   "package": "DFN-8(5x6)",
+   "price10": 0.8121,
+   "stock": 3278,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/mosfets_alpha-omega-semicon-aon6411_C81007.html"
+  },
+  {
+   "desc": "-55\u2103~+150\u2103 1 P-Channel 1.18nF 1.57nF 136nC 150W 2.3m\u03a9@10V 20V 600mV 9.246nF 90A P-Channel Standalone \u00b112V PDFN-8(5x6) MOSFETs ROHS",
+   "lcsc": "C52205210",
+   "mfr": "TECH PUBLIC",
+   "mpn": "AON6411",
+   "package": "PDFN-8(5x6)",
+   "price10": 0.3739,
+   "stock": 5001,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "- Lack of specifications ROHS",
+   "lcsc": "C33178421",
+   "mfr": "Alpha (Taiwan)",
+   "mpn": "AON6411",
+   "package": "-",
+   "price10": 2.0881,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "AP7361C-33E-13": [
+  {
+   "desc": "-40\u2103~+85\u2103@(Ta) 1 1A 3.3V 340mV@(1A) 6V 75dB@(1kHz) 80uA Fixed Over Current Protection\u3001Short Circuit Protection\u3001Thermal shutdown\u3001Enable control Positive SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+   "lcsc": "C500795",
+   "mfr": "Diodes Incorporated",
+   "mpn": "AP7361C-33E-13",
+   "package": "SOT-223",
+   "price10": 0.9983,
+   "stock": 2280,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/voltage-regulators-linear-low-drop-out-ldo-regulators_diodes-incorporated-ap7361c-33e-13_C500795.html"
+  }
+ ],
+ "ATO fuse 10A": [
+  {
+   "desc": "10A 32V Blade Fuse - Automotive Fuses ROHS",
+   "lcsc": "C1665004",
+   "mfr": "Littelfuse",
+   "mpn": "0ATO010.V",
+   "package": "-",
+   "price10": 0.1974,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/automotive-fuses_littelfuse-0ato010-v_C1665004.html"
+  },
+  {
+   "desc": "10A 32V - Automotive Fuses ROHS",
+   "lcsc": "C1665295",
+   "mfr": "Littelfuse",
+   "mpn": "0ATO010.MXGLO",
+   "package": "-",
+   "price10": 0.417,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/automotive-fuses_littelfuse-0ato010-mxglo_C1665295.html"
+  },
+  {
+   "desc": "10A 32V - Automotive Fuses ROHS",
+   "lcsc": "C1665537",
+   "mfr": "Littelfuse",
+   "mpn": "0ATO010.VPGLO",
+   "package": "-",
+   "price10": 1.1291,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/automotive-fuses_littelfuse-0ato010-vpglo_C1665537.html"
+  },
+  {
+   "desc": "10A 32V - Automotive Fuses ROHS",
+   "lcsc": "C3661543",
+   "mfr": "Littelfuse",
+   "mpn": "0ATO010.VP",
+   "package": "-",
+   "price10": 0.7582,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/automotive-fuses_littelfuse-0ato010-vp_C3661543.html"
+  },
+  {
+   "desc": "10A 32V - Automotive Fuses ROHS",
+   "lcsc": "C3662470",
+   "mfr": "Littelfuse",
+   "mpn": "0ATO010.HXGLO",
+   "package": "-",
+   "price10": 0.5082,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/automotive-fuses_littelfuse-0ato010-hxglo_C3662470.html"
+  }
+ ],
+ "B2B-PH-K-S": [
+  {
+   "desc": "-25\u2103~+85\u2103 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass Kinked Pin PA66 PH Through Hole Tin UL94V-0 White Plugin,P=2mm Wire To Board Connector ROHS",
+   "lcsc": "C20504437",
+   "mfr": "JST",
+   "mpn": "B2B-PH-K-S",
+   "package": "Plugin,P=2mm",
+   "price10": 0.0219,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b2b-ph-k-s_C20504437.html"
+  },
+  {
+   "desc": "Through hole SMT ROHS",
+   "lcsc": "C9900170324",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "B2B-PH-K-S",
+   "package": "Through hole",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-25\u2103~+85\u2103 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White \u63d2\u4ef6,P=2mm Wire To Board Connector ROHS",
+   "lcsc": "C5251182",
+   "mfr": "JST",
+   "mpn": "B2B-PH-K-S-GW",
+   "package": "Plugin,P=2mm",
+   "price10": 0.1427,
+   "stock": 29037,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b2b-ph-k-s-gw_C5251182.html"
+  },
+  {
+   "desc": "-25\u2103~+85\u2103 1 1x2P 2 250V 2A 2P 2mm Brass PA66 Tin UL94V-0 White \u63d2\u4ef6,P=2mm Wire To Board Connector ROHS",
+   "lcsc": "C51940125",
+   "mfr": "XYECONN",
+   "mpn": "XY-B2B-PH-K-S",
+   "package": "-",
+   "price10": 0.0071,
+   "stock": 9061,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-25\u2103~+85\u2103 1 1x2P 2 250V 2A 2P 2mm 4.7mm 6.05mm 6mm Brass PA66 PH Through Hole Tin UL94V-0 White \u63d2\u4ef6,P=2mm Wire To Board Connector ROHS",
+   "lcsc": "C54444764",
+   "mfr": "BXCONN",
+   "mpn": "B2B-PH-K-S-2PZZ",
+   "package": "Plugin,P=2mm",
+   "price10": 0.0102,
+   "stock": 1435,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "B540C-13-F": [
+  {
+   "desc": "-55\u2103~+125\u2103 40V 550mV@5A 5A Independent SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C908244",
+   "mfr": "FUXINSEMI",
+   "mpn": "SS54C",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.0648,
+   "stock": 4670,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_fuxinsemi-ss54c_C908244.html"
+  },
+  {
+   "desc": "-65\u2103~+150\u2103 100uA 150A 40V 550mV@5A 5A Independent SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C908690",
+   "mfr": "GOODWORK",
+   "mpn": "SS54-SMC",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.0759,
+   "stock": 44685,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_goodwork-ss54-smc_C908690.html"
+  },
+  {
+   "desc": "-55\u2103~+150\u2103 100uA@40V 40V 550mV@5A 5A Independent SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C6807783",
+   "mfr": "FUXINSEMI",
+   "mpn": "B540C",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.1048,
+   "stock": 22396,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_fuxinsemi-b540c_C6807783.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 120A 1mA 40V 460mV@5A 5A Standalone SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C2891322",
+   "mfr": "GOODWORK",
+   "mpn": "SS54L-SMC",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.1056,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_goodwork-ss54l-smc_C2891322.html"
+  },
+  {
+   "desc": "-55\u2103~+150\u2103 1 Independent 100A 40V 500uA@40V 550mV@5A 5A SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C72264",
+   "mfr": "Diodes Incorporated",
+   "mpn": "B540C-13-F",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.1682,
+   "stock": 72230,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_diodes-incorporated-b540c-13-f_C72264.html"
+  }
+ ],
+ "CC0603KRX7R9BB104": [
+  {
+   "desc": "100nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C14663",
+   "mfr": "YAGEO",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "price10": 0.0051,
+   "stock": 35648519,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r9bb104_C14663.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900097451",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900299837",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CC0603KRX7R9BB104",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "R0603 SMT ROHS",
+   "lcsc": "C9900018395",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CC0603KRX7R9BB104-YJLTY",
+   "package": "C0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "CL10A105KB8NNNC": [
+  {
+   "desc": "1uF 50V X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C15849",
+   "mfr": "Samsung Electro-Mechanics",
+   "mpn": "CL10A105KB8NNNC",
+   "package": "0603",
+   "price10": 0.0087,
+   "stock": 14696327,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10a105kb8nnnc_C15849.html"
+  },
+  {
+   "desc": "1uF 50V X5R 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C3040247",
+   "mfr": "Samsung Electro-Mechanics",
+   "mpn": "CL10A105KB8NNNC-YJLTY",
+   "package": "0603",
+   "price10": 0.1602,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900188531",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CL10A105KB8NNNC-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "CL21A106KAYNNNE": [
+  {
+   "desc": "-55\u2103~+85\u2103 10uF 25V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C5137488",
+   "mfr": "FOJAN",
+   "mpn": "FCC0805X106K250FT",
+   "package": "0805",
+   "price10": 0.0229,
+   "stock": 644887,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fojan-fcc0805x106k250ft_C5137488.html"
+  },
+  {
+   "desc": "10uF 25V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C15850",
+   "mfr": "Samsung Electro-Mechanics",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "price10": 0.0221,
+   "stock": 8903794,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl21a106kaynnne_C15850.html"
+  },
+  {
+   "desc": "10uF 25V X5R 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C2922480",
+   "mfr": "Samsung Electro-Mechanics",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "0805",
+   "price10": 0.0149,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl21a106kaynnne_C2922480.html"
+  },
+  {
+   "desc": "C0805 New Arrivals ROHS",
+   "lcsc": "C9900069401",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CL21A106KAYNNNE",
+   "package": "C0805",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "CL21A226MAQNNNE": [
+  {
+   "desc": "-55\u2103~+85\u2103 22uF 25V X5R \u00b120% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C7419435",
+   "mfr": "FOJAN",
+   "mpn": "FCC0805X226M250FT",
+   "package": "0805",
+   "price10": 0.0605,
+   "stock": 518705,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fojan-fcc0805x226m250ft_C7419435.html"
+  },
+  {
+   "desc": "22uF 25V X5R \u00b120% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "lcsc": "C45783",
+   "mfr": "Samsung Electro-Mechanics",
+   "mpn": "CL21A226MAQNNNE",
+   "package": "0805",
+   "price10": 0.0739,
+   "stock": 4063435,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl21a226maqnnne_C45783.html"
+  },
+  {
+   "desc": "0805 SMT ROHS",
+   "lcsc": "C9900205101",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CL21A226MAQNNNE",
+   "package": "0805",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0805 SMT ROHS",
+   "lcsc": "C9900221728",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CL21A226MAQNNNE",
+   "package": "0805",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0805 SMT ROHS",
+   "lcsc": "C9900318643",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "CL21A226MAQNNNE",
+   "package": "0805",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "DG301-5.0-02P": [
+  {
+   "desc": "-30\u2103~+120\u2103 1 17.5A 1x2P 2 250V 2P 5mm Blue Through Hole \u63d2\u4ef6,P=5mm Screw Terminal Blocks ROHS",
+   "lcsc": "C5128812",
+   "mfr": "DEGSON",
+   "mpn": "DG301-5.0-02P-14-00A(H)",
+   "package": "Plugin,P=5mm",
+   "price10": 0.1809,
+   "stock": 2129,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/screw-terminal-blocks_degson-dg301-5-0-02p-14-00a-h_C5128812.html"
+  },
+  {
+   "desc": "-30\u2103~+120\u2103 1 17.5A 1x2P 2 250V 2P 5mm Blue Through Hole \u63d2\u4ef6,P=5mm Screw Terminal Blocks ROHS",
+   "lcsc": "C5371917",
+   "mfr": "DEGSON",
+   "mpn": "DG301-5.0-02P-12-00A(H)",
+   "package": "Plugin,P=5mm",
+   "price10": 0.1484,
+   "stock": 4422,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/screw-terminal-blocks_degson-dg301-5-0-02p-12-00a-h_C5371917.html"
+  },
+  {
+   "desc": "- Lack of specifications ROHS",
+   "lcsc": "C27153554",
+   "mfr": "DEGSON",
+   "mpn": "DG301-5.0-02P-11-00A(H)",
+   "package": "-",
+   "price10": 0.5114,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "Plugin,P=5mm,2P New Arrivals ROHS",
+   "lcsc": "C42407399",
+   "mfr": "DEGSON",
+   "mpn": "DG301-5.0-02P-12-00Z(H)",
+   "package": "Plugin,P=5mm,2P",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "ESP32-S3-WROOM-1-N16R8": [
+  {
+   "desc": "-103.5dBm -40\u2103~+65\u2103 2.4GHz 20.5dBm 355mA 3V~3.6V 95mA ESP32-S3R8 On-board PCB Antenna UART\u3001SPI\u3001I2C\u3001GPIO\u3001I2S\u3001USB SMD,25.5x18mm WiFi Modules ROHS",
+   "lcsc": "C2913202",
+   "mfr": "Espressif Systems",
+   "mpn": "ESP32-S3-WROOM-1-N16R8",
+   "package": "SMD,25.5x18mm",
+   "price10": 4.7726,
+   "stock": 31137,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/wifi-modules_espressif-systems-esp32-s3-wroom-1-n16r8_C2913202.html"
+  },
+  {
+   "desc": "SMD,25.5x18mm SMT ROHS",
+   "lcsc": "C9900317137",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "ESP32-S3-WROOM-1-N16R8_U2",
+   "package": "SMD,25.5x18mm",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "Header 2.54mm 1x3P": [
+  {
+   "desc": "-40\u2103~+105\u2103 1 1x3P 2.54mm 2.5mm 3A 3P 3mm 6mm Black Brass Gold Pin Header Through Hole \u63d2\u4ef6,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C49257",
+   "mfr": "BOOMELE(Boom Precision Elec)",
+   "mpn": "2.54-1*3PPin",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.029,
+   "stock": 344011,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/pin-headers_boomele-boom-precision-elec-2-54-1-3p_C49257.html"
+  },
+  {
+   "desc": "1 1x3P 2.54mm Pin Header Through Hole \u63d2\u4ef6,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C53055673",
+   "mfr": "LXWCONN",
+   "mpn": "254PZ-1x3P-V",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0203,
+   "stock": 808,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "\u63d2\u4ef6,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C54110157",
+   "mfr": "XYECONN",
+   "mpn": "XY-2.54-1*3PZ",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0246,
+   "stock": 8010,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x3P 2.54mm 2.5mm 3 3A 3mm 6mm Black Brass Gold Square pin Through Hole Plugin,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C55629810",
+   "mfr": "SHOU HAN",
+   "mpn": "SH-PZ254V-1x3P",
+   "package": "Plugin,P=2.54mm",
+   "price10": 0.0246,
+   "stock": 1275,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1 1kV 1x3P 2.54mm 2.5mm 3 3A 3mm 6mm Black Brass Gold Right Angle Square pin Push-Pull,P=2.54mm Pin Headers ROHS",
+   "lcsc": "C55629817",
+   "mfr": "SHOU HAN",
+   "mpn": "SH-PZ254R-1x3P",
+   "package": "Push-Pull,P=2.54mm",
+   "price10": 0.0268,
+   "stock": 1970,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "KF301-5.0-2P": [
+  {
+   "desc": "-30\u2103~+120\u2103 1 1.5 14~22 17A 1x2P 2 250V 2P 5mm Blue Through Hole \u63d2\u4ef6,P=5mm Screw Terminal Blocks ROHS",
+   "lcsc": "C474881",
+   "mfr": "Cixi Kefa Elec",
+   "mpn": "KF301-5.0-2P",
+   "package": "Plugin,P=5mm",
+   "price10": 0.1015,
+   "stock": 139719,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/screw-terminal-blocks_cixi-kefa-elec-kf301-5-0-2p_C474881.html"
+  }
+ ],
+ "KT-0603R": [
+  {
+   "desc": "-40\u2103~+85\u2103 1.6mm x 0.8mm square LED 1.8V~2.4V 120\u00b0 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS",
+   "lcsc": "C2286",
+   "mfr": "Hubei KENTO Elec",
+   "mpn": "KT-0603R",
+   "package": "0603",
+   "price10": 0.0077,
+   "stock": 9965905,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/led-indication-discrete_hubei-kento-elec-kt-0603r_C2286.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900097460",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "KT-0603R",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "Plugin,D=8mm New Arrivals ROHS",
+   "lcsc": "C9900157608",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "KT-0603R",
+   "package": "Plugin,D=8mm",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900186077",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "KT-0603R",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900190623",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "KT-0603R",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "MAX98357AETE+T": [
+  {
+   "desc": "-40\u2103~+85\u2103 2.4mA 2.5V~5.5V 3.2Wx1@4\u03a9 77dB 92% Automatic mute/no-noise switch\u3001Enable/shutdown function\u3001Filterless architecture Class D TQFN-16-EP(3x3) Audio Amplifiers ROHS",
+   "lcsc": "C910544",
+   "mfr": "Analog Devices Inc./Maxim Integrated",
+   "mpn": "MAX98357AETE+T",
+   "package": "TQFN-16-EP(3x3)",
+   "price10": 1.08,
+   "stock": 22636,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/audio-amplifiers_analog-devices-inc-maxim-integrated-max98357aete-t_C910544.html"
+  }
+ ],
+ "SM04B-SRSS-TB": [
+  {
+   "desc": "SMD-4P SMT ROHS",
+   "lcsc": "C9900000999",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "SM04B-SRSS-TB",
+   "package": "SM04B",
+   "price10": 0.0007,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "SMD-4P New Arrivals ROHS",
+   "lcsc": "C9900058894",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "SM04B-SRSS-TB",
+   "package": "SMD-4P",
+   "price10": 1.0621,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-25\u2103~+85\u2103 1 1A 1mm 1x4P 4 4P 50V Brass LCP Surface Mount, Right Angle Tin UL94V-0 SMD,P=1mm,\u5367\u8d34 Wire To Board Connector ROHS",
+   "lcsc": "C51940130",
+   "mfr": "XYECONN",
+   "mpn": "XY-SM04B-SRSS-TB",
+   "package": "SMD,P=1mm,Surface Mount\uff0cRight Angle",
+   "price10": 0.0393,
+   "stock": 19816,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-25\u2103~+85\u2103 1 1A 1mm 1x4P 2.9mm 4 4.32mm 4P 50V 6mm Auxiliary Solder Pin Copper alloy PA SH Surface Mount, Right Angle Tin UL94V-0 White SMD,P=1mm,\u5367\u8d34 Wire To Board Connector ROHS",
+   "lcsc": "C160404",
+   "mfr": "JST",
+   "mpn": "SM04B-SRSS-TB(LF)(SN)",
+   "package": "SMD,P=1mm,Surface Mount\uff0cRight Angle",
+   "price10": 0.2272,
+   "stock": 96678,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/wire-to-board-connector_jst-sm04b-srss-tb-lf-sn_C160404.html"
+  },
+  {
+   "desc": "- Lack of specifications ROHS",
+   "lcsc": "C28867426",
+   "mfr": "JST",
+   "mpn": "SM04B-SRSS-TB(LF)(SN)(P)",
+   "package": "-",
+   "price10": 1.4575,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "SN74AHCT1G125DBVR": [
+  {
+   "desc": "-40\u2103~+125\u2103 1.65V~5.5V 2.6ns@5.0V,50pF 24mA 24mA 2uA 74LVC Tri-State SOT-23-5 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C3040595",
+   "mfr": "TECH PUBLIC",
+   "mpn": "74LVC1G125GV-TP",
+   "package": "SOT-23-5",
+   "price10": 0.0899,
+   "stock": 20705,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_tech-public-74lvc1g125gv-tp_C3040595.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 1 10uA 4.5V~5.5V 6.5ns@5V,15pF 74AHCT 8mA 8mA Output enable Tri-State Unidirectional SOT-23-5 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C7484",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT1G125DBVR",
+   "package": "SOT-23-5",
+   "price10": 0.1262,
+   "stock": 19322,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct1g125dbvr_C7484.html"
+  },
+  {
+   "desc": "SOT-23-5 New Arrivals ROHS",
+   "lcsc": "C7495013",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT1G125DBVRG4",
+   "package": "SOT-23-5",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 1 10uA 12ns@5V,50pF 2V 3.8V\u30014.4V 4.5V~5.5V 440mV 74AHCT 800mV 8mA 8mA SOT-23-5 Logic Gates ROHS",
+   "lcsc": "C20617903",
+   "mfr": "UMW(Youtai Semiconductor Co., Ltd.)",
+   "mpn": "SN74AHCT1G125DBVR(UMW)",
+   "package": "SOT-23-5",
+   "price10": 0.0533,
+   "stock": 16558,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/logic-gates_umw-youtai-semiconductor-co-ltd-sn74ahct1g125dbvr-umw_C20617903.html"
+  }
+ ],
+ "SS34": [
+  {
+   "desc": "-55\u2103~+125\u2103 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS",
+   "lcsc": "C8678",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS34",
+   "package": "SMA(DO-214AC)",
+   "price10": 0.0344,
+   "stock": 1477661,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss34_C8678.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 1 Independent 100A 3A 40V 500mV@3A 500uA@40V SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C13354",
+   "mfr": "Vishay Intertech",
+   "mpn": "SS34-E3/57T",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.2794,
+   "stock": 3883,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_vishay-intertech-ss34-e3-57t_C13354.html"
+  },
+  {
+   "desc": "-55\u2103~+150\u2103 3A 40V 500uA@40V 550mV@3A Independent SMB(DO-214AA) Schottky Diodes ROHS",
+   "lcsc": "C13762",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS34B",
+   "package": "SMB(DO-214AA)",
+   "price10": 0.0468,
+   "stock": 221963,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss34b_C13762.html"
+  },
+  {
+   "desc": "-55\u2103~+150\u2103 3A 40V 500uA@40V 550mV@3A Independent SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C13763",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS34C",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.0775,
+   "stock": 52700,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss34c_C13763.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 3A 40V 500uA@40V 550mV@3A 80A Independent SMAF Schottky Diodes ROHS",
+   "lcsc": "C60396",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS34F",
+   "package": "SMAF",
+   "price10": 0.0432,
+   "stock": 44636,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss34f_C60396.html"
+  }
+ ],
+ "SS54": [
+  {
+   "desc": "-55\u2103~+150\u2103 175A 1mA@40V 40V 550mV@5A 5A Independent SMC(DO-214AB) Schottky Diodes ROHS",
+   "lcsc": "C16103",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS54C",
+   "package": "SMC(DO-214AB)",
+   "price10": 0.1017,
+   "stock": 35213,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss54c_C16103.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 1mA@40V 40V 550mV@5A 5A Independent SMA(DO-214AC) Schottky Diodes ROHS",
+   "lcsc": "C22452",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS54",
+   "package": "SMA(DO-214AC)",
+   "price10": 0.0435,
+   "stock": 1113228,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss54_C22452.html"
+  },
+  {
+   "desc": "-50\u2103~+150\u2103 1mA@40V 40V 550mV@5A 5A Independent SMB(DO-214AA) Schottky Diodes ROHS",
+   "lcsc": "C32513",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS54B",
+   "package": "SMB(DO-214AA)",
+   "price10": 0.0755,
+   "stock": 66195,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss54b_C32513.html"
+  },
+  {
+   "desc": "-50\u2103~+125\u2103 1 Independent 150A 40V 500uA@40V 550mV@5A 5A SMAF Schottky Diodes ROHS",
+   "lcsc": "C64882",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS54F",
+   "package": "SMAF",
+   "price10": 0.0545,
+   "stock": 30647,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss54f_C64882.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 1 Independent 120A 1mA@40V 40V 550mV@5A 5A SMBF Schottky Diodes ROHS",
+   "lcsc": "C64884",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "SS54BF",
+   "package": "SMBF",
+   "price10": 0.0786,
+   "stock": 4387,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-ss54bf_C64884.html"
+  }
+ ],
+ "TS-1187A-B-A-B": [
+  {
+   "desc": "-30\u2103~+85\u2103 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+   "lcsc": "C318884",
+   "mfr": "XKB Connection",
+   "mpn": "TS-1187A-B-A-B",
+   "package": "SMD-4P,5.1x5.1mm",
+   "price10": 0.0197,
+   "stock": 306500,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/tactile-switches_xkb-connection-ts-1187a-b-a-b_C318884.html"
+  },
+  {
+   "desc": "SMD-4P New Arrivals ROHS",
+   "lcsc": "C9900133338",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "TS-1187A-B-A-B",
+   "package": "SMD-4P",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "SMD-4P,5.1x5.1mm SMT ROHS",
+   "lcsc": "C9900251063",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "TS-1187A-B-A-B",
+   "package": "SMD-4P,5.1x5.1mm",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "TYPE-C-31-M-12": [
+  {
+   "desc": "-30\u2103~+80\u2103 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS",
+   "lcsc": "C165948",
+   "mfr": "Korean Hroparts Elec",
+   "mpn": "TYPE-C-31-M-12",
+   "package": "SMD",
+   "price10": 0.1866,
+   "stock": 180993,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/usb-connectors_korean-hroparts-elec-type-c-31-m-12_C165948.html"
+  },
+  {
+   "desc": "type-c-16 New Arrivals ROHS",
+   "lcsc": "C9900091786",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "TYPE-C-31-M-12",
+   "package": "type-c-16",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-30\u2103~+85\u2103 1 10,000 cycles 16P 20V 6A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS",
+   "lcsc": "C5337088",
+   "mfr": "Korean Hroparts Elec",
+   "mpn": "TYPE-C-31-M-12A",
+   "package": "SMD",
+   "price10": 0.2394,
+   "stock": 1794,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/usb-connectors_korean-hroparts-elec-type-c-31-m-12a_C5337088.html"
+  },
+  {
+   "desc": "SMD USB Connectors ROHS",
+   "lcsc": "C56451877",
+   "mfr": "Korean Hroparts Elec",
+   "mpn": "TYPE-C-31-M-12B",
+   "package": "SMD",
+   "price10": 0.1981,
+   "stock": 50,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "SMD USB Connectors ROHS",
+   "lcsc": "C56451878",
+   "mfr": "Korean Hroparts Elec",
+   "mpn": "TYPE-C-31-M-12C",
+   "package": "SMD",
+   "price10": 0.2456,
+   "stock": 42,
+   "type": "expand",
+   "url": null
+  }
+ ],
+ "USBLC6-2SC6": [
+  {
+   "desc": "-40\u2103~+125\u2103 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C7519",
+   "mfr": "STMicroelectronics",
+   "mpn": "USBLC6-2SC6",
+   "package": "SOT-23-6L",
+   "price10": 0.1616,
+   "stock": 44175,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_stmicroelectronics-usblc6-2sc6_C7519.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 0.35pF\u30010.8pF 100nA 15V 2 5V 9V ESD IEC 61000-4-2\u3001IEC 61000-4-5\u3001IEC 61000-4-4 SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C558442",
+   "mfr": "TECH PUBLIC",
+   "mpn": "TPUSBLC6-2SC6",
+   "package": "SOT-23-6",
+   "price10": 0.0461,
+   "stock": 13746,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_tech-public-tpusblc6-2sc6_C558442.html"
+  },
+  {
+   "desc": "0.35pF\u30010.8pF 100nA 150W@8/20us 15V 2 5V 6A@8/20us 6V ESD SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C2687116",
+   "mfr": "UMW(Youtai Semiconductor Co., Ltd.)",
+   "mpn": "USBLC6-2SC6",
+   "package": "SOT-23-6",
+   "price10": 0.0478,
+   "stock": 131412,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_umw-youtai-semiconductor-co-ltd-usblc6-2sc6_C2687116.html"
+  },
+  {
+   "desc": "-55\u2103~+125\u2103 0.35pF 12V 150W 2 5V 6A 6V 80nA ESD IEC 61000-4-2\u3001IEC 61000-4-5\u3001IEC 61000-4-4 Unidirectional SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C2827654",
+   "mfr": "TECH PUBLIC",
+   "mpn": "USBLC6-2SC6",
+   "package": "SOT-23-6",
+   "price10": 0.0448,
+   "stock": 164964,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_tech-public-usblc6-2sc6_C2827654.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 0.8pF 150W 15V 1uA 2 5V 6A 9V ESD IEC 61000-4-2 Unidirectional SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C2830148",
+   "mfr": "MSKSEMI",
+   "mpn": "MSUSBLC6-2SC6",
+   "package": "SOT-23-6",
+   "price10": 0.1237,
+   "stock": 1832,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_msksemi-msusblc6-2sc6_C2830148.html"
+  }
+ ]
+}

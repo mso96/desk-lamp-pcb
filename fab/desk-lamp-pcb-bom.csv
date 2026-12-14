@@ -1,0 +1,39 @@
+Item #,Designator,Qty,Manufacturer,Mfg Part #,Description / Value,Package / Footprint,Type,Supplier,Supplier Part #,Supplier Link,Unit Price USD (qty 10),Ext Price USD
+1,C1,1,SamYoung,NXA16V2200M12.5*20 5.0TP,"2200uF 16V - 2200uF 16V radial electrolytic, D12.5 x 20 mm, P5.0 mm, 35 mOhm",CP_Radial_D12.5mm_P5.00mm,THT,LCSC,C3002441,https://www.lcsc.com/product-detail/C3002441.html,0.3742,0.3742
+2,"C2,C4,C11",3,Samsung,CL21A226MAQNNNE,22uF - 22uF 25V X5R 0805 MLCC,0805,SMD,LCSC,C45783,https://www.lcsc.com/product-detail/C45783.html,0.0739,0.2217
+3,"C3,C5,C8",3,Samsung,CL21A106KAYNNNE,10uF - 10uF 25V X5R 0805 MLCC,0805,SMD,LCSC,C15850,https://www.lcsc.com/product-detail/C15850.html,0.0221,0.0663
+4,"C6,C9,C10",3,YAGEO,CC0603KRX7R9BB104,100nF - 100nF 50V X7R 0603 MLCC,0603,SMD,LCSC,C14663,https://www.lcsc.com/product-detail/C14663.html,0.0051,0.0153
+5,C7,1,Samsung,CL10A105KB8NNNC,1uF - 1uF 50V X5R 0603 MLCC,0603,SMD,LCSC,C15849,https://www.lcsc.com/product-detail/C15849.html,0.0087,0.0087
+6,D1,1,MDD,SS54C,"SS54C - Schottky 40 V 5 A, SMC",D_SMC,SMD,LCSC,C16103,https://www.lcsc.com/product-detail/C16103.html,0.1017,0.1017
+7,D2,1,MDD,SS34,"SS34 - Schottky 40 V 3 A, SMA",D_SMA,SMD,LCSC,C8678,https://www.lcsc.com/product-detail/C8678.html,0.0344,0.0344
+8,F1,1,Littelfuse,178.6165.0002,"ATO 10A - PCB fuse holder for ATO blade fuses, 30 A (fit a 10 A ATO fuse)",FuseHolder_Blade_ATO_Littelfuse_FLR_178.6165,THT,LCSC,C207061,https://www.lcsc.com/product-detail/C207061.html,1.9852,1.9852
+9,J1,1,Cixi Kefa,KF301-5.0-2P,"5V 10A IN - Screw terminal 2-pin, 5.0 mm, 17 A, 14-22 AWG","TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",THT,LCSC,C474881,https://www.lcsc.com/product-detail/C474881.html,0.1015,0.1015
+10,J2,1,Korean Hroparts,TYPE-C-31-M-12,"USB-C - USB-C 2.0 receptacle, 16 pin, SMD",USB_C_Receptacle_HRO_TYPE-C-31-M-12,SMD,LCSC,C165948,https://www.lcsc.com/product-detail/C165948.html,0.1866,0.1866
+11,J3,1,JST,B2B-PH-K-S(LF)(SN),"SPEAKER - JST PH 2-pin vertical header, 2.0 mm (speaker)",JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,THT,LCSC,C5251182,https://www.lcsc.com/product-detail/C5251182.html,0.1427,0.1427
+12,J4,1,JST,SM04B-SRSS-TB(LF)(SN),"QWIIC VL53L1X - JST SH 4-pin right angle SMD, 1.0 mm (Qwiic / STEMMA QT)",JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,SMD,LCSC,C160404,https://www.lcsc.com/product-detail/C160404.html,0.2272,0.2272
+13,J5,1,BOOMELE,2.54-1*3PPin,NEOPIXEL - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+14,J6,1,SHOU HAN,SH-PZ254V-1x6P,INMP441 MIC - Pin header 1x6 2.54 mm vertical,PinHeader_1x06_P2.54mm_Vertical,THT,LCSC,C55629813,https://www.lcsc.com/product-detail/C55629813.html,0.0461,0.0461
+15,J7,1,BOOMELE,2.54-1*10PPin,BREAKOUT - Pin header 1x10 2.54 mm vertical,PinHeader_1x10_P2.54mm_Vertical,THT,LCSC,C57369,https://www.lcsc.com/product-detail/C57369.html,0.0726,0.0726
+16,J10,1,BOOMELE,2.54-1*3PPin,SERVO1 - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+17,J11,1,BOOMELE,2.54-1*3PPin,SERVO2 - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+18,J12,1,BOOMELE,2.54-1*3PPin,SERVO3 - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+19,J13,1,BOOMELE,2.54-1*3PPin,SERVO4 - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+20,J14,1,BOOMELE,2.54-1*3PPin,SERVO5 - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+21,J15,1,BOOMELE,2.54-1*3PPin,SERVO6 - Pin header 1x3 2.54 mm vertical,PinHeader_1x03_P2.54mm_Vertical,THT,LCSC,C49257,https://www.lcsc.com/product-detail/C49257.html,0.029,0.029
+22,LED1,1,Foshan NationStar,NCD0603G1,GREEN 3V3 - Green LED 0603,0603,SMD,LCSC,C84267,https://www.lcsc.com/product-detail/C84267.html,0.0153,0.0153
+23,LED2,1,Hubei KENTO,KT-0603R,RED servo 5V - Red LED 0603,0603,SMD,LCSC,C2286,https://www.lcsc.com/product-detail/C2286.html,0.0077,0.0077
+24,Q1,1,Alpha & Omega,AON6411,"AON6411 - P-MOSFET -20 V -85 A, approx 4.6 mOhm at Vgs -4.5 V, DFN 5x6 (reverse polarity)",AO_DFN-8-1EP_5.55x5.2mm_P1.27mm_EP4.12x4.6mm,SMD,LCSC,C81007,https://www.lcsc.com/product-detail/C81007.html,0.8121,0.8121
+25,"R1,R6,R7",3,UNI-ROYAL,0603WAF1002T5E,10k - 10k 1% 0603 resistor,0603,SMD,LCSC,C25804,https://www.lcsc.com/product-detail/C25804.html,0.0017,0.0051
+26,"R2,R3",2,UNI-ROYAL,0603WAF1001T5E,1k - 1k 1% 0603 resistor,0603,SMD,LCSC,C21190,https://www.lcsc.com/product-detail/C21190.html,0.0015,0.003
+27,"R4,R5",2,UNI-ROYAL,0603WAF5101T5E,5.1k - 5.1k 1% 0603 resistor,0603,SMD,LCSC,C23186,https://www.lcsc.com/product-detail/C23186.html,0.0015,0.003
+28,R8,1,UNI-ROYAL,0603WAF1004T5E,1M - 1M 1% 0603 resistor,0603,SMD,LCSC,C22935,https://www.lcsc.com/product-detail/C22935.html,0.0016,0.0016
+29,R9,1,UNI-ROYAL,0603WAF3300T5E,330 - 330R 1% 0603 resistor,0603,SMD,LCSC,C23138,https://www.lcsc.com/product-detail/C23138.html,0.0014,0.0014
+30,"R10,R11",2,UNI-ROYAL,0603WAF4701T5E,4.7k - 4.7k 1% 0603 resistor,0603,SMD,LCSC,C23162,https://www.lcsc.com/product-detail/C23162.html,0.0016,0.0032
+31,"R12,R13,R14,R15,R16,R17",6,UNI-ROYAL,0603WAF2200T5E,220 - 220R 1% 0603 resistor,0603,SMD,LCSC,C22962,https://www.lcsc.com/product-detail/C22962.html,0.0016,0.0096
+32,SW1,1,XKB Connection,TS-1187A-B-A-B,EN - Tactile switch SMD 5.1 x 5.1 mm,SW_Push_1P1T_XKB_TS-1187A,SMD,LCSC,C318884,https://www.lcsc.com/product-detail/C318884.html,0.0197,0.0197
+33,SW2,1,XKB Connection,TS-1187A-B-A-B,BOOT - Tactile switch SMD 5.1 x 5.1 mm,SW_Push_1P1T_XKB_TS-1187A,SMD,LCSC,C318884,https://www.lcsc.com/product-detail/C318884.html,0.0197,0.0197
+34,U1,1,Espressif Systems,ESP32-S3-WROOM-1-N16R8,"ESP32-S3-WROOM-1-N16R8 - ESP32-S3 module, 16 MB flash, 8 MB octal PSRAM, PCB antenna",ESP32-S3-WROOM-1_Drill0.3,SMD,LCSC,C2913202,https://www.lcsc.com/product-detail/C2913202.html,4.7726,4.7726
+35,U2,1,Analog Devices (Maxim),MAX98357AETE+T,"MAX98357A - I2S 3.2 W class-D mono amplifier, TQFN-16 3x3",TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,SMD,LCSC,C910544,https://www.lcsc.com/product-detail/C910544.html,1.08,1.08
+36,U3,1,Diodes Inc,AP7361C-33E-13,"AP7361C-33E - 1 A LDO 3.3 V, 340 mV dropout at 1 A, SOT-223",SOT-223-3_TabPin2,SMD,LCSC,C500795,https://www.lcsc.com/product-detail/C500795.html,0.9983,0.9983
+37,U4,1,Texas Instruments,SN74AHCT1G125DBVR,"74AHCT1G125 - Single buffer, TTL-level input, 3.3 V to 5 V level shift, SOT-23-5",SOT-23-5,SMD,LCSC,C7484,https://www.lcsc.com/product-detail/C7484.html,0.1262,0.1262
+38,U5,1,STMicroelectronics,USBLC6-2SC6,"USBLC6-2SC6 - USB 2.0 ESD protection, SOT-23-6",SOT-23-6,SMD,LCSC,C7519,https://www.lcsc.com/product-detail/C7519.html,0.1616,0.1616
