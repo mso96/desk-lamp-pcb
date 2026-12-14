@@ -142,8 +142,12 @@ def build():
         top = Y + min(-g["y"] for g in pl.groups) if pl.groups else Y - 2.54
         bot = Y + max(-g["y"] for g in pl.groups) if pl.groups else Y + 2.54
         has_lr = any(outward(g["angle"])[0] != 0 for g in pl.groups)
+        horiz2 = len(pl.groups) == 2 and all(outward(g["angle"])[1] == 0 for g in pl.groups)
         if is_flag:
             rpos, vpos = (X, Y - 5.0), (X, Y - 3.5)
+            just = None
+        elif horiz2:
+            rpos, vpos = (X, Y - 3.81), (X, Y + 3.81)
             just = None
         elif not has_lr:
             rpos, vpos = (X + 2.54, Y - 1.27), (X + 2.54, Y + 1.27)
@@ -169,8 +173,10 @@ def build():
                 [S("dnp"), S("yes" if p.get("dnp") else "no")],
                 [S("uuid"), uid("sym", p["ref"])]]
         for name, val, (px, py), hide in props:
-            node.append([S("property"), name, val, [S("at"), px, py, 0],
-                         effects(just if name in ("Reference", "Value") else None, hide=hide)])
+            if not hide and name in ("Reference", "Value"):
+                node.append([S("property"), name, val, [S("at"), px, py, 0], effects(just)])
+            else:
+                node.append([S("property"), name, val, [S("at"), px, py, 0], effects(None, hide=hide)])
         for pin in pl.pins:
             node.append([S("pin"), pin["num"], [S("uuid"), uid("pin", p["ref"], pin["num"])]])
         node.append([S("instances"), [S("project"), D.PROJECT,

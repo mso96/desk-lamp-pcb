@@ -13288,25 +13288,23 @@
 		(dnp no)
 		(uuid "26ca911b-8b65-5809-bb38-314462b0af88")
 		(property "Reference" "D2"
-			(at 161.29 168.91 0)
+			(at 157.48 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "SS34"
-			(at 161.29 171.45 0)
+			(at 157.48 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
@@ -14737,25 +14735,23 @@
 		(dnp no)
 		(uuid "48847584-325e-55e3-9aec-d3167bae5f1a")
 		(property "Reference" "LED1"
-			(at 140.97 245.11 0)
+			(at 137.16 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "GREEN 3V3"
-			(at 140.97 247.65 0)
+			(at 137.16 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
@@ -15159,25 +15155,23 @@
 		(dnp no)
 		(uuid "57d9bddc-cf59-5885-b3da-c56886e779a6")
 		(property "Reference" "LED2"
-			(at 52.07 82.55 0)
+			(at 48.26 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "RED servo 5V"
-			(at 52.07 85.09 0)
+			(at 48.26 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
@@ -15737,25 +15731,23 @@
 		(dnp no)
 		(uuid "650572d3-bdad-5066-9b1f-0318b9435aed")
 		(property "Reference" "J3"
-			(at 356.87 173.99 0)
+			(at 353.06 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "SPEAKER"
-			(at 356.87 179.07 0)
+			(at 353.06 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
@@ -16702,25 +16694,23 @@
 		(dnp no)
 		(uuid "941e5e11-472e-52c9-b8b7-d098031d4291")
 		(property "Reference" "D1"
-			(at 156.21 34.29 0)
+			(at 152.4 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "SS54C"
-			(at 156.21 36.83 0)
+			(at 152.4 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMC"
@@ -17235,25 +17225,23 @@
 		(dnp no)
 		(uuid "a9b474cb-2257-549e-9872-84266e81ff55")
 		(property "Reference" "J1"
-			(at 36.83 34.29 0)
+			(at 33.02 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "5V 10A IN"
-			(at 36.83 39.37 0)
+			(at 33.02 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
@@ -18054,25 +18042,23 @@
 		(dnp no)
 		(uuid "c876a3cb-5304-5f97-9e7e-80e06cf9f304")
 		(property "Reference" "SW2"
-			(at 285.75 118.11 0)
+			(at 281.94 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "BOOT"
-			(at 285.75 120.65 0)
+			(at 281.94 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
@@ -19163,25 +19149,23 @@
 		(dnp no)
 		(uuid "eab8c402-3f79-576b-a1ef-11b9019dee95")
 		(property "Reference" "SW1"
-			(at 227.33 118.11 0)
+			(at 223.52 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "EN"
-			(at 227.33 120.65 0)
+			(at 223.52 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"

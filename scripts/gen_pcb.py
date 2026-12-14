@@ -343,6 +343,81 @@ def header():
             layers, setup]
 
 
+def _seg_dist(px, py, x1, y1, x2, y2):
+    dx, dy = x2 - x1, y2 - y1
+    L = dx * dx + dy * dy
+    t = 0.0 if L == 0 else max(0.0, min(1.0, ((px - x1) * dx + (py - y1) * dy) / L))
+    return math.hypot(px - (x1 + t * dx), py - (y1 + t * dy))
+
+
+def _inside(poly, x, y):
+    c = False
+    for i in range(len(poly)):
+        x1, y1 = poly[i]
+        x2, y2 = poly[(i + 1) % len(poly)]
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            c = not c
+    return c
+
+
+def courtyards():
+    out = []
+    for p in D.PARTS:
+        fp = footprint(p["footprint"])
+        xs, ys = [], []
+        for g in fp:
+            if isinstance(g, list) and g and g[0] in ("fp_line", "fp_rect") and find(g, "layer")[1] == "F.CrtYd":
+                for k in ("start", "end"):
+                    e = find(g, k)
+                    xs.append(float(e[1])); ys.append(float(e[2]))
+        if not xs:
+            continue
+        corners = [rot_xy(x, y, p["rot"]) for x in (min(xs), max(xs)) for y in (min(ys), max(ys))]
+        cx = [p["x"] + c[0] for c in corners]
+        cy = [p["y"] + c[1] for c in corners]
+        out.append((min(cx), min(cy), max(cx), max(cy)))
+    return out
+
+
+def stitch_vias(tracks, vias, pitch=5.0, size=0.8, drill=0.4):
+    """GND vias on a grid wherever nothing else is near, tying top and bottom GND pours together."""
+    r = size / 2
+    gap = 0.35
+    pads = pads_abs()
+    crt = courtyards()
+    keep = [poly for _, poly in TOP_ZONES] + [[(25.0, -1.0), (75.0, -1.0), (75.0, 7.5), (25.0, 7.5)]]
+    out = []
+    y = 2.5
+    while y < D.BOARD_H - 2.0:
+        x = 2.5
+        while x < D.BOARD_W - 2.0:
+            ok = 2.0 <= x <= D.BOARD_W - 2.0 and 2.0 <= y <= D.BOARD_H - 2.0
+            ok = ok and not any(_inside(k, x, y) for k in keep)
+            ok = ok and not any(a - 0.3 <= x <= c + 0.3 and b - 0.3 <= y <= d + 0.3 for a, b, c, d in crt)
+            ok = ok and all(math.hypot(x - hx, y - hy) > 4.5 for hx, hy in
+                            [(p["x"], p["y"]) for p in D.PARTS if p["ref"].startswith("H")])
+            if ok:
+                for (x1, y1, x2, y2, w, layer, net) in tracks:
+                    if _seg_dist(x, y, x1, y1, x2, y2) < w / 2 + r + gap:
+                        ok = False
+                        break
+            if ok:
+                for (vx, vy, vs, vd, net) in vias + out:
+                    if math.hypot(x - vx, y - vy) < vs / 2 + r + gap:
+                        ok = False
+                        break
+            if ok:
+                for pd in pads:
+                    if math.hypot(x - pd["x"], y - pd["y"]) < math.hypot(pd["w"], pd["h"]) / 2 + r + gap:
+                        ok = False
+                        break
+            if ok:
+                out.append((x, y, size, drill, "GND"))
+            x += pitch
+        y += pitch
+    return out
+
+
 def build(routes=None, out=OUT):
     netnum = net_numbers()
     pcb = header()
@@ -357,6 +432,9 @@ def build(routes=None, out=OUT):
     if routes:
         tr = tr + routes[0]
         vi = vi + routes[1]
+        st = stitch_vias(tr, vi)
+        print("stitching vias:", len(st))
+        vi = vi + st
     for i, (x1, y1, x2, y2, w, layer, net) in enumerate(tr):
         pcb.append([S("segment"), [S("start"), x1 + OX, y1 + OY], [S("end"), x2 + OX, y2 + OY],
                     [S("width"), w], [S("layer"), layer], [S("net"), netnum[net]],

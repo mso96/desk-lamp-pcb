@@ -38,6 +38,8 @@ def cli(*args, check=True):
     cmd = ["kicad-cli"] + list(args)
     r = subprocess.run(cmd, capture_output=True, text=True)
     out = "\n".join(l for l in (r.stdout + r.stderr).splitlines() if "Fontconfig" not in l)
+    if args and args[0] == "pcb" and args[1] == "render" and r.returncode == 0:
+        out = "rendered " + args[-2]
     if out.strip():
         print("   " + out.strip().replace("\n", "\n   "))
     if check and r.returncode != 0:
@@ -114,7 +116,7 @@ def main():
     cli("sch", "export", "bom", "-o", raw_bom,
         "--fields", "Reference,Value,Footprint,${QUANTITY},Manufacturer,MPN,LCSC,Description,${DNP}",
         "--labels", "Refs,Value,Footprint,Qty,Manufacturer,MPN,LCSC,Description,DNP",
-        "--group-by", "Value,Footprint,MPN", "--exclude-dnp", SCH)
+        "--group-by", "MPN,Footprint", "--exclude-dnp", SCH)
     fabout.make_bom(raw_bom, os.path.join(FAB, D.PROJECT + "-bom.csv"))
     fabout.make_cpl(raw_pos, os.path.join(FAB, D.PROJECT + "-cpl.csv"))
 

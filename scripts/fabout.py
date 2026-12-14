@@ -114,7 +114,7 @@ def make_bom(raw_csv, out_csv):
             total += ext or 0.0
             nparts += qty
             rows.append([len(rows) + 1, ",".join(refs), qty, src.get("mfr", ""), src.get("mpn", ""),
-                         "%s - %s" % (r["Value"], src.get("desc", "")), package(p["footprint"]),
+                         (src.get("desc", "") if len(refs) > 1 else "%s - %s" % (r["Value"], src.get("desc", ""))), package(p["footprint"]),
                          mount_type(p["footprint"]), "LCSC", src.get("lcsc", ""),
                          "https://www.lcsc.com/product-detail/%s.html" % src["lcsc"] if src.get("lcsc") else "",
                          price if price is not None else "", ext])
