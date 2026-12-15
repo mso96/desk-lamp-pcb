@@ -1,16 +1,8 @@
 ** Drc report for desk-lamp-pcb.kicad_pcb **
-** Created on 2026-12-14T23:12:34 **
+** Created on 2026-12-15T00:45:27 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 2 DRC violations **
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(50.0000 mm, 117.0000 mm): Segment on Edge.Cuts
-    @(51.6000 mm, 57.3000 mm): Segment of J2 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(50.0000 mm, 117.0000 mm): Segment on Edge.Cuts
-    @(51.6000 mm, 66.7000 mm): Segment of J2 on F.Silkscreen
+** Found 0 DRC violations **
 
 ** Found 0 unconnected pads **
 

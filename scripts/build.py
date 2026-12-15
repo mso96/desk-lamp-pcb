@@ -70,8 +70,26 @@ def report_counts(path):
     return out
 
 
+def placement_check():
+    """Unrouted board + DRC, listing everything except missing connections."""
+    out = os.path.join(ROOT, "routing", "tmp", "place-drc.json")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    cli("pcb", "drc", "--refill-zones", "--severity-all", "--format", "json", "-o", out, PCB, check=False)
+    d = json.load(open(out))
+    n = 0
+    for v in d.get("violations", []):
+        if v.get("type") in ("unconnected_items",):
+            continue
+        n += 1
+        print("   %-8s %-26s %s" % (v["severity"], v["type"], " | ".join(i["description"] for i in v["items"])))
+    print("   placement issues:", n)
+
+
 def main():
     do_route = "--route" in sys.argv
+    for a in sys.argv[1:]:
+        if a.startswith("--skip="):           # debug: --place --skip=U6,R22 leaves footprints out
+            os.environ["LAMP_SKIP_FP"] = a[7:]
     for d in (REP, GERB, DOCS):
         os.makedirs(d, exist_ok=True)
 
@@ -81,6 +99,9 @@ def main():
     gen_sch.build()
     cli("sch", "upgrade", "--force", SCH)
     gen_pcb.build()
+    if "--place" in sys.argv:
+        placement_check()
+        return
     route.write_dsn()
     if do_route or not os.path.exists(route.SES):
         freeroute()
@@ -117,8 +138,8 @@ def main():
         "--fields", "Reference,Value,Footprint,${QUANTITY},Manufacturer,MPN,LCSC,Description,${DNP}",
         "--labels", "Refs,Value,Footprint,Qty,Manufacturer,MPN,LCSC,Description,DNP",
         "--group-by", "MPN,Footprint", "--exclude-dnp", SCH)
-    fabout.make_bom(raw_bom, os.path.join(FAB, D.PROJECT + "-bom.csv"))
-    fabout.make_cpl(raw_pos, os.path.join(FAB, D.PROJECT + "-cpl.csv"))
+    fabout.make_bom(raw_bom, os.path.join(FAB, D.PROJECT + "-bom.csv"), os.path.join(FAB, D.PROJECT + "-cost.csv"))
+    fabout.make_cpl(raw_pos, os.path.join(FAB, D.PROJECT + "-cpl.csv"), gen_pcb.pads_abs())
 
     print("== docs")
     cli("sch", "export", "pdf", "-o", os.path.join(DOCS, "schematic.pdf"), SCH)

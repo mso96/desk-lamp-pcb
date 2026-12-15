@@ -9,17 +9,23 @@ from kicadlib import ROOT, uid
 
 KDIR = os.path.join(ROOT, "kicad")
 
-# Conservative fab limits (PCBWay standard is 0.1 mm trace/space, 0.15 mm drill).
+# PCBWay limits for 2 oz (70 um) finished outer copper, "normal process" column of
+# https://www.pcbway.com/capabilities.html and the 1/2/3 oz table on
+# https://www.pcbway.com/helpcenter/ordering_parameter_instruction/What_is_the_Min_Track_Spacing_for_1oz__2oz__3oz__Copper_weight_.html
+#   track / space >= 7 / 8 mil (0.178 / 0.203 mm)       -> 0.20 / 0.21 mm here
+#   annular ring: via >= 7 mil, component hole >= 12 mil  -> 0.18 mm vias, 0.305 mm PTH pads (DRU file)
+#   hole to hole: via >= 11 mil, component hole >= 16 mil -> 0.30 mm, 0.41 mm (DRU file)
+#   copper to board edge (CNC) >= 0.25 mm                 -> 0.30 mm
 RULES = {
     "allow_blind_buried_vias": False,
     "allow_microvias": False,
     "max_error": 0.005,
-    "min_clearance": 0.15,
-    "min_connection": 0.15,
+    "min_clearance": 0.21,
+    "min_connection": 0.2,
     "min_copper_edge_clearance": 0.3,
     "min_groove_width": 0.0,
     "min_hole_clearance": 0.25,
-    "min_hole_to_hole": 0.25,
+    "min_hole_to_hole": 0.3,
     "min_microvia_diameter": 0.2,
     "min_microvia_drill": 0.1,
     "min_resolved_spokes": 2,
@@ -27,12 +33,25 @@ RULES = {
     "min_text_height": 0.8,
     "min_text_thickness": 0.08,
     "min_through_hole_diameter": 0.3,
-    "min_track_width": 0.15,
-    "min_via_annular_width": 0.15,
-    "min_via_diameter": 0.6,
+    "min_track_width": 0.2,
+    "min_via_annular_width": 0.18,
+    "min_via_diameter": 0.7,
     "solder_mask_to_copper_clearance": 0.0,
     "use_height_for_length_calcs": True,
 }
+
+# Rules the board setup cannot express. Plated holes of 0.5 mm and up are component holes;
+# smaller plated holes (the ESP32 exposed-pad vias) fall under the via rules above.
+DRU = """(version 1)
+
+(rule "PCBWay 2oz: component hole annular ring >= 12 mil"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.5mm")
+  (constraint annular_width (min 0.305mm)))
+
+(rule "PCBWay 2oz: component hole to hole >= 16 mil"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Hole_Size_X >= 0.5mm && B.Hole_Size_X >= 0.5mm")
+  (constraint hole_to_hole (min 0.41mm)))
+"""
 
 
 def netclass(name, width, clearance, via, priority):
@@ -46,7 +65,7 @@ def netclass(name, width, clearance, via, priority):
 
 
 def main():
-    classes = [netclass("Default", 0.25, 0.2, (0.8, 0.4), 2147483647)]
+    classes = [netclass("Default", 0.25, D.DEFAULT_CLEARANCE, (0.8, 0.4), 2147483647)]
     patterns = []
     for i, (name, nc) in enumerate(D.NETCLASS.items()):
         classes.append(netclass(name, nc["width"], nc["clearance"], nc["via"], i))
@@ -99,6 +118,8 @@ def main():
     with open(os.path.join(KDIR, D.PROJECT + ".kicad_pro"), "w") as f:
         json.dump(pro, f, indent=2, sort_keys=True)
         f.write("\n")
+    with open(os.path.join(KDIR, D.PROJECT + ".kicad_dru"), "w") as f:
+        f.write(DRU)
     # Project library tables: the local 'lamp' library plus every stock library the design uses,
     # referenced through KiCad's own path variables so the project opens on any KiCad 10 install.
     fplibs = sorted({p["footprint"].split(":")[0] for p in D.PARTS} - {"lamp"})
