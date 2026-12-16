@@ -20,7 +20,7 @@ SES = os.path.join(ROUTE_DIR, D.PROJECT + ".ses")
 
 # Nets carried only by copper zones and hand-placed copper; Freerouting leaves them alone.
 ZONE_ONLY = {"+5V_SERVO", "VIN_RAW", "VIN_FUSED"}
-CLEARANCE = 0.2
+CLEARANCE = D.DEFAULT_CLEARANCE
 
 
 def um(v):
@@ -128,7 +128,7 @@ def write_dsn():
         nets.setdefault(net, []).append("%s-%s" % (ref, pname))
 
     tr, vi = G.manual_copper()
-    vias_used = {(0.8, 0.4), (0.6, 0.3), (1.0, 0.5)}
+    vias_used = {(0.8, 0.4), (0.7, 0.3), (1.0, 0.5)}
     lines = []
     w = lines.append
     w('(pcb %s' % q(D.PROJECT + ".dsn"))
@@ -145,8 +145,8 @@ def write_dsn():
     for poly in bot_ko:
         w('    (keepout "" (polygon B.Cu 0 %s))' % " ".join(pt(x, y) for x, y in poly))
     w('    (via "Via[0-1]_800:400_um" "Via[0-1]_1000:500_um")')
-    w('    (rule (width 250) (clearance %d) (clearance %d (type default_smd)) (clearance 150 (type smd_smd)))'
-      % (um(CLEARANCE) + 1, um(CLEARANCE) + 1))
+    w('    (rule (width 250) (clearance %d) (clearance %d (type default_smd)) (clearance %d (type smd_smd)))'
+      % (um(CLEARANCE) + 1, um(CLEARANCE) + 1, um(CLEARANCE) + 1))
     w('  )')
     w('  (placement')
     for p in D.PARTS:

@@ -3,7 +3,7 @@
   (generator "pcbnew")
   (generator_version "10.0")
   (layer "F.Cu")
-  (descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf (EP via drill changed to 0.3 mm for desk-lamp-pcb)")
+  (descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf (EP vias 0.3 mm drill / 0.7 mm pad for desk-lamp-pcb)")
   (tags "2.4 GHz Wi-Fi and Bluetooth module")
   (property "Reference" "REF**"
     (at -10.5 11.4 90)
@@ -489,7 +489,7 @@
     (uuid "879dcbdf-30dc-4f81-b637-1fd4000b50f1"))
   (pad "41" thru_hole circle
     (at -2.9 1.76 90)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -498,7 +498,7 @@
     (uuid "e8dee418-73fb-4299-a24a-c99fc506ec13"))
   (pad "41" thru_hole circle
     (at -2.9 3.16)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -507,7 +507,7 @@
     (uuid "69aed829-3a44-4791-a707-33cc84462f7a"))
   (pad "41" thru_hole circle
     (at -2.2 1.06)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -516,7 +516,7 @@
     (uuid "1cadd618-79f0-4bf1-88db-a5944572d84e"))
   (pad "41" thru_hole circle
     (at -2.2 2.46)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -525,7 +525,7 @@
     (uuid "78c68a1a-003b-474b-97aa-5fc5a7548a4e"))
   (pad "41" thru_hole circle
     (at -2.2 3.86)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -534,7 +534,7 @@
     (uuid "e74c08bc-50c2-477d-9b06-97310a1d390d"))
   (pad "41" thru_hole circle
     (at -1.5 1.76)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -550,7 +550,7 @@
     (uuid "a039598d-b4bf-41c9-bb5d-5731a11b0e9a"))
   (pad "41" thru_hole circle
     (at -1.5 3.16)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -559,7 +559,7 @@
     (uuid "3462e14d-f877-415a-8b53-496f63df60d2"))
   (pad "41" thru_hole circle
     (at -0.8 1.06)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -568,7 +568,7 @@
     (uuid "d208edff-c132-4ec2-b7b4-840cca7e27cc"))
   (pad "41" thru_hole circle
     (at -0.8 2.46)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -577,7 +577,7 @@
     (uuid "0be97f1b-a517-499d-8409-854fbe773d1f"))
   (pad "41" thru_hole circle
     (at -0.8 3.86)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -586,7 +586,7 @@
     (uuid "d879bd0d-4ddc-47d8-b271-6ac1865b94d9"))
   (pad "41" thru_hole circle
     (at -0.1 1.76)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")
@@ -595,7 +595,7 @@
     (uuid "421f680d-df61-4cd3-9792-22da5d431fa5"))
   (pad "41" thru_hole circle
     (at -0.1 3.16)
-    (size 0.6 0.6)
+    (size 0.7 0.7)
     (drill 0.3)
     (property pad_prop_heatsink)
     (layers "*.Cu" "F.Mask")

@@ -22,15 +22,23 @@ OUT = os.path.join(ROOT, "kicad", D.PROJECT + ".kicad_pcb")
 SCH_FILE = D.PROJECT + ".kicad_sch"
 
 # Footprints whose pads connect solidly (no thermal spokes) to zones: high-current parts.
-SOLID_ZONE = {"J1", "F1", "C1", "Q1", "D1"} | {"J%d" % (10 + i) for i in range(6)}
+SOLID_ZONE = {"J1", "F1", "C1", "Q1", "D1", "D3", "J9", "C12", "TP1"} | {"J%d" % (10 + i) for i in range(6)}
+# Footprints whose pads do not connect to zones at all. J2: the narrow GND pads between signal pads
+# can neither get two thermal spokes nor a solid connection without sub-0.2 mm copper necks, so they
+# are tied to the shell pads with routed tracks instead.
+NO_ZONE = {"J2"}
 
 # ----------------------------------------------------------------------------- copper areas
 # Polygons in board coordinates. These are also exported to Freerouting as keepouts so that
 # the autorouter leaves the high-current copper alone.
 ZONE_VIN_RAW = [(9.4, 66.0), (28.6, 66.0), (28.6, 77.8), (17.2, 77.8), (17.2, 71.9), (9.4, 71.9)]
 ZONE_VIN_FUSED = [(29.6, 69.4), (46.0, 69.4), (46.0, 77.8), (29.6, 77.8)]
+# Servo rail: Q1 -> neck -> D1/D3/R18 area, servo header strip along the bottom edge, and a branch up
+# the right edge to the ring power terminal J9 and its bulk cap C12.
 ZONE_5V_SERVO = [(46.2, 79.2), (46.2, 72.0), (48.5, 72.0), (48.5, 65.5), (53.0, 65.5), (53.0, 58.4),
-                 (61.5, 58.4), (61.5, 69.3), (91.8, 69.3), (91.8, 79.2)]
+                 (57.8, 58.4), (57.8, 56.9), (59.4, 56.9), (59.4, 58.4),
+                 (61.5, 58.4), (61.5, 69.3), (90.6, 69.3), (90.6, 62.4), (83.6, 62.4), (83.6, 58.2),
+                 (97.9, 58.2), (97.9, 70.5), (91.8, 70.5), (91.8, 79.2)]
 # Bottom layer region kept as solid GND (servo and power return path).
 KEEP_B_GND = [(8.0, 65.2), (92.5, 65.2), (92.5, 79.4), (8.0, 79.4)]
 
@@ -83,8 +91,15 @@ def manual_copper():
     for local, inner in (((-1.4375, 0.25), (-0.4, 0.25)), ((1.4375, -0.25), (0.4, -0.25)),
                          ((-0.25, -1.4375), (-0.25, -0.4))):
         path([(ux + local[0], uy + local[1]), (ux + inner[0], uy + inner[1])], 0.25, "GND")
-    vi.append((ux, uy, 0.6, 0.3, "GND"))
+    vi.append((ux, uy, 0.7, 0.3, "GND"))
     path([(ux + 0.25, uy + 1.4375), (ux + 0.75, uy + 1.4375), (ux + 0.75, uy + 2.8)], 0.25, "+5V")
+    # D3 TVS anode: short wide strap to two GND vias (the anode pad sits inside the servo-rail zone)
+    a = _pad_abs("D3", "2")
+    vy = a[1] + 2.15
+    path([a, (a[0], vy)], 1.2, "GND")
+    path([(a[0] - 0.7, vy), (a[0] + 0.7, vy)], 0.8, "GND")
+    vi.append((a[0] - 0.7, vy, 0.8, 0.4, "GND"))
+    vi.append((a[0] + 0.7, vy, 0.8, 0.4, "GND"))
     return tr, vi
 
 
@@ -198,7 +213,8 @@ def place_footprint(p, netnum):
                 item[2] = "~"
             elif item[1] == "Description":
                 item[2] = src.get("desc", "")
-            elif item[1] == "Reference" and re.match(r"^(R\d+|C\d+|LED\d+|H\d+|J1|J3|J6|U4)$", p["ref"]):
+            elif item[1] == "Reference" and re.match(
+                    r"^(R\d+|C\d+|LED\d+|H\d+|TP\d+|J1|J3|J5|J6|J7|J8|J9|U1|U4|U7|D3)$", p["ref"]):
                 # small passives: refdes stays on the fab layer only, silkscreen is too tight
                 ly = find(item, "layer")
                 ly[1] = "F.Fab"
@@ -224,6 +240,8 @@ def place_footprint(p, netnum):
     node.insert(idx + 2, [S("sheetfile"), SCH_FILE])
     if p["ref"] in SOLID_ZONE:
         node.insert(idx + 3, [S("zone_connect"), 2])
+    elif p["ref"] in NO_ZONE:
+        node.insert(idx + 3, [S("zone_connect"), 0])
     if not p["bom"]:
         attr = find(node, "attr")
         if attr is not None and S("exclude_from_bom") not in attr:
@@ -284,23 +302,35 @@ def silk_items():
     t.append(silk_text("FUSE 10A ATO", 29.4, 78.5, 0.8, key="fuse"))
     for i in range(6):
         x = D.SERVO_X0 + i * D.SERVO_DX
-        t.append(silk_text("S%d" % (i + 1), x, 65.6, 0.8, key="servo%d" % i))
+        # left of each series resistor; S1 goes right of R12 because D3 sits on its left
+        t.append(silk_text("S%d" % (i + 1), x + 0.75 if i == 0 else x - 1.95, 64.0, 0.8, rot=90,
+                           key="servo%d" % i))
     t.append(silk_text("SIG", 92.4, 68.0, 0.8, just="left", key="sig"))
     t.append(silk_text("5V", 92.4, 70.54, 0.8, just="left", key="5v"))
     t.append(silk_text("GND", 92.4, 73.08, 0.8, just="left", key="gnd"))
     t.append(silk_text("USB", 8.0, 13.2, 1.0, key="usb"))
-    t.append(silk_text("SPK", 3.5, 33.8, 1.0, key="spk"))
+    # speaker: J8 screw terminal and J3 JST PH in parallel
+    t.append(silk_text("+", 11.5, 31.5, 1.2, key="spk+"))
+    t.append(silk_text("-", 11.5, 36.5, 1.2, key="spk-"))
+    t.append(silk_text("SPK", 11.5, 34.0, 0.8, rot=90, key="spk"))
+    t.append(silk_text("SPK", 7.6, 43.0, 0.8, rot=90, key="spkph"))
     for i, name in enumerate(["3V3", "GND", "SCK", "WS", "SD", "L/R"]):
-        t.append(silk_text(name, 4.6, 48.0 + i * 2.54, 0.8, just="left", key="mic" + name))
-    t.append(silk_text("MIC", 2.8, 45.6, 1.0, key="mic"))
+        t.append(silk_text(name, 4.6, 48.5 + i * 2.54, 0.8, just="left", key="mic" + name))
+    t.append(silk_text("MIC", 8.4, 47.4, 1.0, key="mic"))
     for i, name in enumerate(["5V", "DIN", "GND"]):
-        t.append(silk_text(name, 95.6, 49.0 + i * 2.54, 0.8, just="right", key="neo" + name))
-    t.append(silk_text("NEOPIXEL", 95.6, 56.6, 0.8, just="right", key="neo"))
+        t.append(silk_text(name, 95.6, D.NEO_Y + i * 2.54, 0.8, just="right", key="neo" + name))
+    t.append(silk_text("NEOPIXEL", 95.6, D.NEO_Y - 1.9, 0.8, just="right", key="neo"))
+    # ring power terminal J9 (fed from the protected main input)
+    t.append(silk_text("+ RING 5V", 94.9, 65.4, 0.8, key="ring+"))
     t.append(silk_text("QWIIC", 92.0, 9.6, 0.8, key="qwiic"))
     for i, name in enumerate(["3V3", "GND", "TX", "RX", "IO1", "IO2", "IO38", "IO39", "IO40", "IO21"]):
-        t.append(silk_text(name, 95.6, 21.0 + i * 2.54, 0.8, just="right", key="bo" + name))
+        t.append(silk_text(name, 95.6, D.BREAKOUT_Y + i * 2.54, 0.8, just="right", key="bo" + name))
     t.append(silk_text("EN", 31.0, 16.0, 0.8, key="en"))
     t.append(silk_text("BOOT", 67.0, 34.0, 0.8, key="boot"))
+    # test points
+    t.append(silk_text("VSERVO", 75.0, 77.4, 0.8, just="left", key="tp1"))
+    for key, x, name in (("tp2", 37.0, "5V"), ("tp3", 40.5, "3V3"), ("tp4", 44.0, "GND")):
+        t.append(silk_text(name, x, 39.9, 0.8, key=key))
     t.append(silk_text("desk-lamp-pcb rev %s" % D.REV, 40.0, 50.0, 1.2, key="title"))
     t.append(silk_text("CERN-OHL-P-2.0", 40.0, 52.2, 0.8, key="lic"))
     return t
@@ -322,10 +352,11 @@ def header():
              [S("layer"), "F.SilkS", [S("type"), "Top Silk Screen"], [S("color"), "White"]],
              [S("layer"), "F.Paste", [S("type"), "Top Solder Paste"]],
              [S("layer"), "F.Mask", [S("type"), "Top Solder Mask"], [S("color"), "Green"], [S("thickness"), 0.01]],
-             [S("layer"), "F.Cu", [S("type"), "copper"], [S("thickness"), 0.035]],
-             [S("layer"), "dielectric 1", [S("type"), "core"], [S("thickness"), 1.51], [S("material"), "FR4"],
+             [S("layer"), "F.Cu", [S("type"), "copper"], [S("thickness"), D.COPPER_MM]],
+             [S("layer"), "dielectric 1", [S("type"), "core"],
+              [S("thickness"), round(1.6 - 2 * D.COPPER_MM - 2 * 0.01, 3)], [S("material"), "FR4"],
               [S("epsilon_r"), 4.5], [S("loss_tangent"), 0.02]],
-             [S("layer"), "B.Cu", [S("type"), "copper"], [S("thickness"), 0.035]],
+             [S("layer"), "B.Cu", [S("type"), "copper"], [S("thickness"), D.COPPER_MM]],
              [S("layer"), "B.Mask", [S("type"), "Bottom Solder Mask"], [S("color"), "Green"], [S("thickness"), 0.01]],
              [S("layer"), "B.Paste", [S("type"), "Bottom Solder Paste"]],
              [S("layer"), "B.SilkS", [S("type"), "Bottom Silk Screen"], [S("color"), "White"]],
@@ -338,7 +369,7 @@ def header():
             [S("generator_version"), "9.0"],
             [S("general"), [S("thickness"), 1.6], [S("legacy_teardrops"), S("no")]],
             [S("paper"), "A4"],
-            [S("title_block"), [S("title"), "Desk lamp controller"], [S("date"), "2026-12-14"],
+            [S("title_block"), [S("title"), "Desk lamp controller"], [S("date"), "2026-12-15"],
              [S("rev"), D.REV], [S("comment"), 1, "CERN-OHL-P-2.0"]],
             layers, setup]
 
@@ -424,8 +455,10 @@ def build(routes=None, out=OUT):
     pcb.append([S("net"), 0, ""])
     for n, i in sorted(netnum.items(), key=lambda kv: kv[1]):
         pcb.append([S("net"), i, n])
+    skip = set(filter(None, os.environ.get("LAMP_SKIP_FP", "").split(",")))   # debug: leave footprints out
     for p in D.PARTS:
-        pcb.append(place_footprint(p, netnum))
+        if p["ref"] not in skip:
+            pcb.append(place_footprint(p, netnum))
     pcb += outline()
     pcb += silk_items()
     tr, vi = manual_copper()

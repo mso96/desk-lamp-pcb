@@ -80,6 +80,52 @@
    "url": null
   }
  ],
+ "0603WAF1003T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100k\u03a9 100mW 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C25803",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF1003T5E",
+   "package": "0603",
+   "price10": 0.002,
+   "stock": 18001330,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html"
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900190626",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1003T5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C3445919",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF1003T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900208627",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF1003T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
  "0603WAF1004T5E": [
   {
    "desc": "-55\u2103~+155\u2103 100mW 1M\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
@@ -174,6 +220,30 @@
    "url": null
   }
  ],
+ "0603WAF330JT5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 33\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C23140",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF330JT5E",
+   "package": "0603",
+   "price10": 0.0018,
+   "stock": 3754248,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf330jt5e_C23140.html"
+  },
+  {
+   "desc": "0603 SMT ROHS",
+   "lcsc": "C9900332190",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF330JT5E",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
  "0603WAF4701T5E": [
   {
    "desc": "-55\u2103~+155\u2103 100mW 4.7k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
@@ -220,6 +290,30 @@
    "url": null
   }
  ],
+ "0603WAF4702T5E": [
+  {
+   "desc": "-55\u2103~+155\u2103 100mW 47k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
+   "lcsc": "C25819",
+   "mfr": "UNI-ROYAL(Uniroyal Elec)",
+   "mpn": "0603WAF4702T5E",
+   "package": "0603",
+   "price10": 0.0033,
+   "stock": 3802848,
+   "type": "base",
+   "url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4702t5e_C25819.html"
+  },
+  {
+   "desc": "0603 New Arrivals ROHS",
+   "lcsc": "C9900048854",
+   "mfr": "JLCPCB Assembly",
+   "mpn": "0603WAF4702T5E-YJLTY",
+   "package": "0603",
+   "price10": 0.0398,
+   "stock": 0,
+   "type": "expand",
+   "url": null
+  }
+ ],
  "0603WAF5101T5E": [
   {
    "desc": "-55\u2103~+155\u2103 100mW 5.1k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS",
@@ -242,6 +336,63 @@
    "stock": 0,
    "type": "expand",
    "url": null
+  }
+ ],
+ "1000uF 10V": [
+  {
+   "desc": "-55\u2103~+105\u2103 10.2mm 1000uF 10V 10mm 2800hrs@105\u2103 320mA@120Hz \u00b120% SMD,D10xL10.2mm Aluminum Electrolytic Capacitors - SMD ROHS",
+   "lcsc": "C970713",
+   "mfr": "DMBJ",
+   "mpn": "RVT1A102M1010 1000UF 10V",
+   "package": "SMD,D10xL10.2mm",
+   "price10": 0.1244,
+   "stock": 45,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-smd_dmbj-rvt1a102m1010-1000uf-10v_C970713.html"
+  },
+  {
+   "desc": "-55\u2103~+105\u2103 1000uF 10V 10mm 10mm 5000hrs@105\u2103 80m\u03a9@100kHz 850mA@100kHz \u00b120% SMD,D10xL10mm Aluminum Electrolytic Capacitors - SMD ROHS",
+   "lcsc": "C165632",
+   "mfr": "SamYoung Electronics",
+   "mpn": "BXJ 10V1000 10*10",
+   "package": "SMD,D10xL10mm",
+   "price10": 0.3079,
+   "stock": 735,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-smd_samyoung-electronics-bxj-10v1000-10-10_C165632.html"
+  },
+  {
+   "desc": "-40\u2103~+105\u2103 1000uF 10V 15mm 3.5mm 6000hrs@105\u2103 840mA@100kHz 87m\u03a9@100kHz 8mm \u00b120% \u63d2\u4ef6,D8xL15mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+   "lcsc": "C350135",
+   "mfr": "SamYoung Electronics",
+   "mpn": "NXA 10V1000 M 8*15",
+   "package": "Plugin,D8xL15mm",
+   "price10": 0.1958,
+   "stock": 2015,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_samyoung-electronics-nxa-10v1000-m-8-15_C350135.html"
+  },
+  {
+   "desc": "10000hrs@105\u2103 1000uF 10V 12mm 3.5mm 8mm \u00b120% \u63d2\u4ef6,D8xL12mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+   "lcsc": "C494548",
+   "mfr": "KNSCHA",
+   "mpn": "SHW1000UF10V8X12",
+   "package": "Plugin,D8xL12mm",
+   "price10": 0.0986,
+   "stock": 8631,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_knscha-shw1000uf10v8x12_C494548.html"
+  },
+  {
+   "desc": "-55\u2103~+105\u2103 1000uF 10V 10mm 2000hrs@105\u2103 310mA@120Hz 8mm Polarized \u00b120% SMD,D8xL10.5mm Aluminum Electrolytic Capacitors - SMD ROHS",
+   "lcsc": "C2904875",
+   "mfr": "KNSCHA",
+   "mpn": "RVT1000UF10V34RV0081",
+   "package": "SMD,D8xL10.5mm",
+   "price10": 0.0897,
+   "stock": 15336,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-smd_knscha-rvt1000uf10v34rv0081_C2904875.html"
   }
  ],
  "178.6165.0002": [
@@ -483,6 +634,63 @@
    "stock": 3462,
    "type": "expand",
    "url": null
+  }
+ ],
+ "74AHCT541": [
+  {
+   "desc": "-40\u2103~+125\u2103 1 10ns@5.5V,15pF 4.5V~5.5V 40uA 74AHCT 8 8mA 8mA TTL compatible CMOS Tri-State Unidirectional TSSOP-20L Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C54411090",
+   "mfr": "MDD(Microdiode Semiconductor)",
+   "mpn": "74AHCT541PW",
+   "package": "TSSOP-20L",
+   "price10": 0.2592,
+   "stock": 804,
+   "type": "expand",
+   "url": null
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 4.5V~5.5V 40uA 6.2ns@5V,50pF 74AHCT 8 8mA 8mA Tri-State Unidirectional PDIP-20 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C1548386",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541N",
+   "package": "PDIP-20",
+   "price10": 0.2621,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct541n_C1548386.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 20uA 4.4ns@5V,50pF 4.5V~5.5V 74AHCT 8 8mA 8mA Power-off isolation\u3001Output enable\u3001Level shifting Schmitt trigger Tri-State Unidirectional DHVQFN-20(2.5x4.5) Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C554673",
+   "mfr": "Nexperia",
+   "mpn": "74AHCT541ABQX",
+   "package": "DHVQFN-20(2.5x4.5)",
+   "price10": 0.5065,
+   "stock": 30,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_nexperia-74ahct541abqx_C554673.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 20uA 4.4ns@5V,50pF 4.5V~5.5V 74AHCT 8 8mA 8mA Power-off isolation\u3001Output enable\u3001Level shifting Schmitt trigger Tri-State Unidirectional TSSOP-20 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C554674",
+   "mfr": "Nexperia",
+   "mpn": "74AHCT541APWJ",
+   "package": "TSSOP-20",
+   "price10": 0.1691,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffer/driver/transceiver_nexperia_74ahct541apwj_C554674.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 4.5V~5.5V 40uA 6.2ns@5V,50pF 74AHCT 8 8mA 8mA Output enable Tri-State Unidirectional TSSOP-20 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C2860688",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541PW",
+   "package": "TSSOP-20",
+   "price10": 1.2712,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct541pw_C2860688.html"
   }
  ],
  "AON6411": [
@@ -1155,6 +1363,63 @@
    "url": null
   }
  ],
+ "SMBJ5.0A": [
+  {
+   "desc": "-55\u2103~+150\u2103 5V 600W@10/1000us 65.3A@10/1000us 7.25V 800uA 9.2V IEC 61000-4-2\u3001IEC 61000-4-4 TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C10204",
+   "mfr": "RUILON(Shenzhen Ruilongyuan Elec)",
+   "mpn": "SMBJ5.0A",
+   "package": "DO-214AA(SMB)",
+   "price10": 0.092,
+   "stock": 4060,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_ruilon-shenzhen-ruilongyuan-elec-smbj5-0a_C10204.html"
+  },
+  {
+   "desc": "5V 6.4V 600W 65.2A 800uA 9.2V TVS Unidirectional SMB(DO-214AA) ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C61069",
+   "mfr": "Vishay Intertech",
+   "mpn": "SMBJ5.0A-E3/52",
+   "package": "SMB(DO-214AA)",
+   "price10": 0.1169,
+   "stock": 62126,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_vishay-intertech-smbj5-0a-e3-52_C61069.html"
+  },
+  {
+   "desc": "-65\u2103~+150\u2103 5V 6.4V 600W@10/1000us 65.3A 800uA 9.2V TVS Unidirectional SMB(DO-214AA) ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C78423",
+   "mfr": "Brightking",
+   "mpn": "SMBJ5.0A",
+   "package": "SMB(DO-214AA)",
+   "price10": 0.0541,
+   "stock": 47235,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_brightking-smbj5-0a_C78423.html"
+  },
+  {
+   "desc": "-65\u2103~+150\u2103 5V 6.4V 600W 65.3A 65.3uA 9.2V IEC 61000-4-2\u3001IEC 61000-4-4 TVS Unidirectional DO-214AA ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C83333",
+   "mfr": "Littelfuse",
+   "mpn": "SMBJ5.0A",
+   "package": "DO-214AA",
+   "price10": 0.1043,
+   "stock": 39936,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_littelfuse-smbj5-0a_C83333.html"
+  },
+  {
+   "desc": "-55\u2103~+150\u2103 5V 600W@8.3ms 65.2A 7.23V 800uA 9.2V TVS Unidirectional SMB ESD and Surge Protection (TVS/ESD) ROHS",
+   "lcsc": "C110528",
+   "mfr": "Diodes Incorporated",
+   "mpn": "SMBJ5.0A-13-F",
+   "package": "SMB",
+   "price10": 0.2205,
+   "stock": 5842,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_diodes-incorporated-smbj5-0a-13-f_C110528.html"
+  }
+ ],
  "SN74AHCT1G125DBVR": [
   {
    "desc": "-40\u2103~+125\u2103 1.65V~5.5V 2.6ns@5.0V,50pF 24mA 24mA 2uA 74LVC Tri-State SOT-23-5 Buffers, Drivers, Receivers, Transceivers ROHS",
@@ -1199,6 +1464,63 @@
    "stock": 16558,
    "type": "expand",
    "url": "https://www.lcsc.com/product-detail/logic-gates_umw-youtai-semiconductor-co-ltd-sn74ahct1g125dbvr-umw_C20617903.html"
+  }
+ ],
+ "SN74AHCT541": [
+  {
+   "desc": "-40\u2103~+125\u2103 1 4.5V~5.5V 40uA 6.2ns@5V,50pF 74AHCT 8 8mA 8mA Tri-State Unidirectional PDIP-20 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C1548386",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541N",
+   "package": "PDIP-20",
+   "price10": 0.2621,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct541n_C1548386.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 4.5V~5.5V 40uA 6.2ns@5V,50pF 74AHCT 8 8mA 8mA Output enable Tri-State Unidirectional TSSOP-20 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C2860688",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541PW",
+   "package": "TSSOP-20",
+   "price10": 1.2712,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct541pw_C2860688.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 4.5V~5.5V 40uA 74AHCT 8 8mA 8mA 9.5ns@5V,50pF Output enable TTL Compatible CMOS Tri-State Unidirectional SOIC-20-300mil Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C2868671",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541DW",
+   "package": "SOIC-20-300mil",
+   "price10": 0.7304,
+   "stock": 0,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct541dw_C2868671.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 4.5V~5.5V 40uA 6.5ns@5V,15pF 74AHCT 8 8mA 8mA Output enable TTL Compatible CMOS Tri-State SOIC-20-208mil Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C7491",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541NSR",
+   "package": "SOIC-20-208mil",
+   "price10": 0.8644,
+   "stock": 993,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffer/driver/transceiver_texas instruments_sn74ahct541nsr_C7491.html"
+  },
+  {
+   "desc": "-40\u2103~+125\u2103 1 4.5V~5.5V 40uA 74AHCT 8 8mA 8mA 9.5ns@5V,50pF Tri-State TSSOP-20 Buffers, Drivers, Receivers, Transceivers ROHS",
+   "lcsc": "C50989",
+   "mfr": "Texas Instruments",
+   "mpn": "SN74AHCT541PWR",
+   "package": "TSSOP-20",
+   "price10": 0.3255,
+   "stock": 100255,
+   "type": "expand",
+   "url": "https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74ahct541pwr_C50989.html"
   }
  ],
  "SS34": [
